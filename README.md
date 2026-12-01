@@ -42,7 +42,18 @@ Crear una experiencia clara y accesible donde una persona pueda encontrar una pe
 
 ## Estado
 
-SubVerse se encuentra en desarrollo activo. La versión actual funciona localmente y todavía no representa una publicación comercial.
+SubVerse se encuentra en desarrollo activo. Las fases 1 a 4 están completadas y la Fase 5 está en desarrollo con 3 de 5 iniciativas terminadas. El roadmap actual contiene 30 iniciativas organizadas en 9 fases. La versión actual funciona localmente y todavía no representa una publicación comercial.
+
+### Hito actual
+
+- Temporadas y episodios conectados al catálogo.
+- Subtítulos asociados al episodio correcto.
+- Conversaciones vinculadas exclusivamente a cada SRT, con respuestas y Me gusta.
+- Carga de SRT por selección o arrastre, con cuenta y autorización obligatorias.
+- Administración, roles, moderación, auditoría y control de recursos validados.
+- 23 pruebas automatizadas y compilación de producción ejecutadas correctamente.
+
+Los siguientes objetivos son la experiencia especializada de anime y el menú lateral de navegación y descubrimiento.
 
 ## Próximamente
 
