@@ -8,11 +8,13 @@ SubVerse es una plataforma web en desarrollo para descubrir subtítulos, traduci
 
 ## Objetivo
 
-Crear una experiencia clara y accesible donde una persona pueda encontrar una película o serie, identificar subtítulos compatibles, conocer quién los aportó y traducir sus propios archivos conservando los tiempos originales.
+Crear una experiencia clara y accesible donde una persona pueda encontrar una película, serie o anime, identificar subtítulos compatibles, conocer quién los aportó y traducir sus propios archivos conservando los tiempos originales.
 
 ## Funciones desarrolladas
 
-- Catálogo dinámico de películas y series con TMDB.
+- Catálogo dinámico de películas, series y anime con TMDB.
+- Experiencia especializada de anime con títulos localizados y originales, estrenos semanales, novedades y finalizados.
+- Menú lateral responsive para navegar por catálogo, herramientas y comunidad.
 - Búsqueda inteligente y fichas localizadas en español e inglés.
 - Traducción de subtítulos SRT en el navegador.
 - Perfiles, avatares, autenticación y acceso con Google.
@@ -42,7 +44,7 @@ Crear una experiencia clara y accesible donde una persona pueda encontrar una pe
 
 ## Estado
 
-SubVerse se encuentra en desarrollo activo. Las fases 1 a 4 están completadas y la Fase 5 está en desarrollo con 3 de 5 iniciativas terminadas. El roadmap actual contiene 30 iniciativas organizadas en 9 fases. La versión actual funciona localmente y todavía no representa una publicación comercial.
+SubVerse se encuentra en desarrollo activo. Las fases 1 a 5 están completadas, con 18 iniciativas terminadas. El roadmap actual contiene 30 iniciativas organizadas en 9 fases. La versión actual funciona localmente y todavía no representa una publicación comercial.
 
 ### Hito actual
 
@@ -50,10 +52,12 @@ SubVerse se encuentra en desarrollo activo. Las fases 1 a 4 están completadas y
 - Subtítulos asociados al episodio correcto.
 - Conversaciones vinculadas exclusivamente a cada SRT, con respuestas y Me gusta.
 - Carga de SRT por selección o arrastre, con cuenta y autorización obligatorias.
+- Catálogos separados de películas, series y anime, con búsqueda por títulos originales o localizados.
+- Navegación lateral accesible con las funciones futuras identificadas sin simular que están disponibles.
 - Administración, roles, moderación, auditoría y control de recursos validados.
 - 23 pruebas automatizadas y compilación de producción ejecutadas correctamente.
 
-Los siguientes objetivos son la experiencia especializada de anime y el menú lateral de navegación y descubrimiento.
+El siguiente objetivo es completar la Fase 6: comunidad de subtítulos, duplicados y circuito de reportes.
 
 ## Próximamente
 
